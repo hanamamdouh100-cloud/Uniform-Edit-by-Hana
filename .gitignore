@@ -1,0 +1,5 @@
+# Hana's original source images stay on this computer only
+/5774*.jpg
+
+# local tooling
+.claude/

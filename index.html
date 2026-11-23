@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uniform Edit by Hana — We don't just sell a uniform, we create an identity</title>
+  <meta name="description" content="Uniform Edit by Hana — custom-designed uniforms for restaurants, cafés, beauty salons, spas, schools, nurseries and events. يونيفورم مصمم خصيصاً لهوية علامتك.">
+  <meta name="theme-color" content="#FF6A1F">
+  <meta property="og:title" content="Uniform Edit by Hana">
+  <meta property="og:description" content="We don't just sell a uniform — we create an identity.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+
+  <div class="thread" aria-hidden="true"><span id="threadBar"></span></div>
+
+  <!-- ───────── Top ribbon ───────── -->
+  <div class="topbar" aria-hidden="true">
+    <div class="marquee marquee--slow">
+      <div class="marquee__track" data-marquee>
+        <span data-i18n="slogan">We don't just sell a uniform — we create an identity</span><i>✦</i>
+        <span data-i18n="top.custom">Custom-designed uniforms for your team</span><i>✦</i>
+        <span data-i18n="top.sectors">Restaurants · Cafés · Salons · Spas · Schools · Nurseries · Events</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────── Navigation ───────── -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Uniform Edit by Hana — home">
+      <span class="brand__word">Uniform<br>Edit</span>
+      <span class="brand__by">by</span>
+      <span class="brand__sig" role="img" aria-label="Hana"></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#fitting-room" data-i18n="nav.fit">Fitting room</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#about" data-i18n="nav.about">About Hana</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language / تغيير اللغة">
+        <span class="lang__globe" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.2-3 14.800 0 18"/></svg>
+        </span>
+        <span id="langLabel">عربي</span>
+      </button>
+      <a class="btn btn--ink btn--sm nav__cta" href="https://wa.me/966568616522" target="_blank" rel="noopener" data-wa data-i18n="nav.cta">Let's talk</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────── Hero ───────── -->
+    <section class="hero">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--dot" data-depth="0.12"></span>
+        <span class="shape shape--ring" data-depth="-0.08"></span>
+        <svg class="shape shape--squiggle" data-depth="0.18" viewBox="0 0 220 40" fill="none"><path d="M4 20c18-22 36-22 54 0s36 22 54 0 36-22 54 0 36 22 50 4" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+        <svg class="shape shape--star" data-depth="-0.2" viewBox="0 0 100 100"><path d="M50 0l11 33 34-9-25 26 25 26-34-9-11 33-11-33-34 9 25-26L5 24l34 9z" fill="currentColor"/></svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow load-in" style="--d:0"><span class="eyebrow__dot"></span><span data-i18n="hero.eyebrow">Custom uniform design studio</span></p>
+          <h1 class="hero__title" id="heroTitle" data-i18n-html="hero.title" data-split>We don't just sell a uniform. We create an <em>identity</em>.</h1>
+          <p class="hero__sub load-in" style="--d:5" data-i18n="hero.sub">Uniforms sketched from scratch and tailored to your team — so people recognise your brand before anyone says a word.</p>
+          <div class="hero__cta load-in" style="--d:6">
+            <a class="btn btn--orange" href="#fitting-room"><span data-i18n="hero.cta1">Try on the designs</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://wa.me/966568616522" target="_blank" rel="noopener" data-wa>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+              <span data-i18n="hero.cta2">WhatsApp Hana</span>
+            </a>
+          </div>
+          <ul class="hero__chips load-in" style="--d:7">
+            <li data-i18n="sec.restaurants">Restaurants</li>
+            <li data-i18n="sec.cafes">Cafés</li>
+            <li data-i18n="sec.salons">Beauty salons</li>
+            <li data-i18n="sec.spas">Spas</li>
+            <li data-i18n="sec.schools">Schools</li>
+            <li data-i18n="sec.nurseries">Nurseries</li>
+            <li data-i18n="sec.events">Events</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" id="heroVisual">
+          <div class="arch arch--blue load-pop" style="--d:2" data-depth="0.06">
+            <img class="sticker" src="assets/img/st-410.webp" alt="Sketch: service uniform with green bib apron" width="300" height="1100">
+          </div>
+          <div class="arch arch--orange load-pop" style="--d:3" data-depth="-0.05">
+            <img class="sticker" src="assets/img/st-424.webp" alt="Sketch: chef uniform with navy waist apron" width="300" height="1100">
+          </div>
+          <div class="arch arch--yellow load-pop" style="--d:4" data-depth="0.09">
+            <img class="sticker" src="assets/img/st-416.webp" alt="Sketch: host suit in forest green" width="300" height="1100">
+          </div>
+
+          <div class="badge load-pop" style="--d:6" aria-hidden="true">
+            <svg class="badge__ring" viewBox="0 0 200 200">
+              <defs><path id="badgeCircle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+              <text><textPath href="#badgeCircle" startOffset="0">UNIFORM EDIT BY HANA ✦ WE CREATE AN IDENTITY ✦ </textPath></text>
+            </svg>
+            <svg class="badge__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8l-9 5 4 8 4-2v21h16V19l4 2 4-8-9-5c-1.500 3-4 4.500-7 4.500S18.500 11 17 8z"/></svg>
+          </div>
+
+          <span class="tagsticker tagsticker--a load-pop" style="--d:7" data-i18n="hero.tag1">Made for your brand</span>
+          <span class="tagsticker tagsticker--b load-pop" style="--d:8" data-i18n="hero.tag2">Sketch → stitch</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Crossing ribbons ───────── -->
+    <div class="ribbons" aria-hidden="true">
+      <div class="ribbon ribbon--blue">
+        <div class="marquee">
+          <div class="marquee__track" data-marquee>
+            <span data-i18n="sec.restaurants">Restaurants</span><i>✦</i>
+            <span data-i18n="sec.cafes">Cafés</span><i>✦</i>
+            <span data-i18n="sec.salons">Beauty salons</span><i>✦</i>
+            <span data-i18n="sec.spas">Spas</span><i>✦</i>
+            <span data-i18n="sec.schools">Schools</span><i>✦</i>
+            <span data-i18n="sec.nurseries">Nurseries</span><i>✦</i>
+            <span data-i18n="sec.events">Events</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+      <div class="ribbon ribbon--yellow">
+        <div class="marquee marquee--reverse">
+          <div class="marquee__track" data-marquee>
+            <span data-i18n="slogan">We don't just sell a uniform — we create an identity</span><i>✂</i>
+            <span data-i18n="slogan">We don't just sell a uniform — we create an identity</span><i>✂</i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────── Fitting room (avatar) ───────── -->
+    <section class="fit section" id="fitting-room">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="fit.eyebrow">The fitting room</span></p>
+          <h2 class="h2" data-i18n-html="fit.title">Meet <span class="mark mark--yellow">Zay</span>. Move, and the uniform changes.</h2>
+          <p class="lead" data-i18n="fit.lead">Zay is our model. Glide your mouse — or slide your finger — across the stage to try on Hana's real designs, one look at a time.</p>
+        </div>
+
+        <div class="fit__grid">
+          <div class="fit__left reveal">
+            <div class="stage" id="stage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Avatar fitting room">
+              <span class="stage__blob" aria-hidden="true"></span>
+              <span class="stage__ring" aria-hidden="true"></span>
+              <span class="stage__num" id="stageNum" aria-hidden="true">01</span>
+              <span class="stage__scan" id="stageScan" aria-hidden="true"></span>
+              <div class="stage__bubble" id="bubble" aria-live="polite"></div>
+              <div class="stage__avatar" id="avatar"></div>
+              <div class="stage__fx" id="stageFx" aria-hidden="true"></div>
+              <div class="stage__hint" id="stageHint">
+                <svg viewBox="0 0 48 24" width="38" height="19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h40M12 4l-8 8 8 8M36 4l8 8-8 8"/></svg>
+                <span data-i18n="fit.hint">Move across me</span>
+              </div>
+              <button class="stage__arrow stage__arrow--prev" id="lookPrev" type="button" aria-label="Previous look">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+              </button>
+              <button class="stage__arrow stage__arrow--next" id="lookNext" type="button" aria-label="Next look">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+            <div class="rail" id="rail" role="tablist" aria-label="Looks"></div>
+          </div>
+
+          <aside class="look reveal" id="lookCard">
+            <div class="look__paper" id="lookPaper">
+              <span class="look__tape" aria-hidden="true"></span>
+              <img id="lookImg" src="assets/img/sk-404.webp" alt="" width="720" height="1280">
+              <span class="look__stamp" data-i18n="fit.stamp">Hana's original sketch</span>
+            </div>
+            <div class="look__info">
+              <p class="look__project" id="lookProject"></p>
+              <h3 class="look__name" id="lookName"></h3>
+              <ul class="look__pieces" id="lookPieces"></ul>
+              <a class="btn btn--blue" id="lookCta" href="https://wa.me/966568616522" target="_blank" rel="noopener">
+                <span data-i18n="fit.cta">I want a look like this</span>
+                <svg class="btn__arrow flip-rtl" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="tape" aria-hidden="true"><div class="tape__inner"></div></div>
+
+    <!-- ───────── Services ───────── -->
+    <section class="services section section--blue" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span><span data-i18n="srv.eyebrow">Who we dress</span></p>
+          <h2 class="h2" data-i18n-html="srv.title">One studio. <span class="mark mark--orange">Seven</span> worlds of work.</h2>
+          <p class="lead" data-i18n="srv.lead">Every space has its own rhythm. We design for the way your team actually moves through the day.</p>
+        </div>
+
+        <div class="tiles">
+          <a class="tile reveal" href="#contact" data-sector="restaurants">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6v14a5 5 0 0 0 10 0V6M19 6v36M34 42V6c-5 3-7 9-7 16h7"/></svg></span>
+            <h3 data-i18n="sec.restaurants">Restaurants</h3>
+            <p data-i18n="srv.restaurants">Chefs, floor crew and hosts — one coherent look from kitchen to table.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="cafes">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18h26v10a12 12 0 0 1-12 12h-2A12 12 0 0 1 8 28V18zM34 21h3a5 5 0 0 1 0 10h-3M16 6c-2 2 2 4 0 7M24 6c-2 2 2 4 0 7"/></svg></span>
+            <h3 data-i18n="sec.cafes">Cafés</h3>
+            <p data-i18n="srv.cafes">Aprons, tees and caps your baristas will actually want to wear.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="salons">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="34" r="6"/><circle cx="12" cy="14" r="6"/><path d="M17 17l25 17M17 31L42 14"/></svg></span>
+            <h3 data-i18n="sec.salons">Beauty salons</h3>
+            <p data-i18n="srv.salons">Polished, easy-to-move-in looks that match the mood of your salon.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="spas">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40c-8-4-10-14 0-30 10 16 8 26 0 30zM24 40c-9 2-17-3-19-14 8 0 14 3 19 14zM24 40c9 2 17-3 19-14-8 0-14 3-19 14z"/></svg></span>
+            <h3 data-i18n="sec.spas">Spas</h3>
+            <p data-i18n="srv.spas">Calm, soft silhouettes that feel like part of the treatment.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="schools">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l20-10 20 10-20 10L4 18zM12 23v10c3 4 8 6 12 6s9-2 12-6V23M44 18v12"/></svg></span>
+            <h3 data-i18n="sec.schools">Schools</h3>
+            <p data-i18n="srv.schools">Smart uniforms for students and staff, made to keep up with school days.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="nurseries">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="26" r="13"/><circle cx="12" cy="13" r="5"/><circle cx="36" cy="13" r="5"/><path d="M19 24v1M29 24v1M20 31c2.500 2 5.500 2 8 0"/></svg></span>
+            <h3 data-i18n="sec.nurseries">Nurseries</h3>
+            <p data-i18n="srv.nurseries">Playful, comfy outfits for little ones — and the teachers chasing them.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile reveal" href="#contact" data-sector="events">
+            <span class="tile__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 26c-6-2-9-8-7-13s8-7 13-4 7 9 4 14-6 5-10 3zM17 26l-2 5 5-1M17 30c2 5-2 7 0 12M34 8l1 4 4 1-4 1-1 4-1-4-4-1 4-1 1-4zM38 28v6M35 31h6"/></svg></span>
+            <h3 data-i18n="sec.eventsLong">Events &amp; parties</h3>
+            <p data-i18n="srv.events">Coordinated crew looks for launches, weddings and celebrations.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+          <a class="tile tile--cta reveal" href="#contact">
+            <h3 data-i18n="srv.other.title">Something else?</h3>
+            <p data-i18n="srv.other.text">If a team wears it, we can design it. Tell us about yours.</p>
+            <span class="tile__go" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Work ───────── -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="work.eyebrow">The work</span></p>
+          <h2 class="h2" data-i18n-html="work.title">From <span class="mark mark--blue">sketch</span> to real life.</h2>
+          <p class="lead" data-i18n="work.lead">Drag the handle to watch a drawing walk off the page and onto the restaurant floor.</p>
+        </div>
+
+        <div class="compare-grid">
+          <figure class="compare reveal" style="--pos:50%">
+            <div class="compare__frame">
+              <img src="assets/img/cmp-chef-photo.webp" alt="Chef wearing the finished two-tone green jacket in the kitchen" width="600" height="800" loading="lazy">
+              <img class="compare__top" src="assets/img/cmp-chef-sketch.webp" alt="Hana's sketch of the two-tone chef jacket" width="600" height="800" loading="lazy">
+              <span class="compare__label compare__label--a" data-i18n="work.sketch">Sketch</span>
+              <span class="compare__label compare__label--b" data-i18n="work.real">Real life</span>
+              <span class="compare__handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+              <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Compare sketch and real photo">
+            </div>
+            <figcaption><b data-i18n="work.c1.title">Rafa · Kitchen chef</b><span data-i18n="work.c1.text">Asymmetric two-tone jacket with pinstripe trousers.</span></figcaption>
+          </figure>
+
+          <figure class="compare reveal" style="--pos:50%">
+            <div class="compare__frame">
+              <img src="assets/img/cmp-crew-photo.webp" alt="Team member wearing the finished green bib apron" width="600" height="800" loading="lazy">
+              <img class="compare__top" src="assets/img/cmp-crew-sketch.webp" alt="Hana's sketch of the green bib apron uniform" width="600" height="800" loading="lazy">
+              <span class="compare__label compare__label--a" data-i18n="work.sketch">Sketch</span>
+              <span class="compare__label compare__label--b" data-i18n="work.real">Real life</span>
+              <span class="compare__handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+              <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Compare sketch and real photo">
+            </div>
+            <figcaption><b data-i18n="work.c2.title">Rafa · Floor crew</b><span data-i18n="work.c2.text">Mandarin-collar shirt, bib apron with embroidered trim, matching cap.</span></figcaption>
+          </figure>
+
+          <div class="compare-note reveal">
+            <span class="compare-note__sig" aria-hidden="true"></span>
+            <p data-i18n="work.note">Every uniform starts as a drawing — front, back and every pocket — so you approve the identity before a single stitch is made.</p>
+          </div>
+        </div>
+
+        <!-- real photos -->
+        <div class="subhead reveal">
+          <h3 class="h3" data-i18n="work.floor.title">On the floor</h3>
+          <p data-i18n="work.floor.text">Real teams, real shifts, wearing the finished pieces.</p>
+        </div>
+        <div class="photos" id="photos">
+          <figure class="photo reveal" data-lb="assets/img/ph-340.webp"><img src="assets/img/ph-340.webp" alt="Host in cream tunic and waist apron with embroidered trim" loading="lazy" width="900" height="1200"><figcaption data-i18n="work.p1">Rafa · Host</figcaption></figure>
+          <figure class="photo reveal" data-lb="assets/img/ph-343.webp"><img src="assets/img/ph-343.webp" alt="Team member in green bib apron and cream cap" loading="lazy" width="900" height="1200"><figcaption data-i18n="work.p2">Rafa · Service</figcaption></figure>
+          <figure class="photo reveal" data-lb="assets/img/ph-339.webp"><img src="assets/img/ph-339.webp" alt="Chef in two-tone green jacket in the kitchen" loading="lazy" width="900" height="1200"><figcaption data-i18n="work.p3">Rafa · Kitchen</figcaption></figure>
+          <figure class="photo reveal" data-lb="assets/img/ph-342.webp"><img src="assets/img/ph-342.webp" alt="Team member in cream polo with green collar" loading="lazy" width="900" height="1200"><figcaption data-i18n="work.p4">Rafa · Crew polo</figcaption></figure>
+          <figure class="photo reveal" data-lb="assets/img/ph-341.webp"><img src="assets/img/ph-341.webp" alt="Team member in green bib apron at the entrance" loading="lazy" width="900" height="1200"><figcaption data-i18n="work.p5">Rafa · Floor</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- sketchbook -->
+      <div class="container">
+        <div class="subhead reveal">
+          <h3 class="h3" data-i18n="work.book.title">The sketchbook</h3>
+          <p data-i18n="work.book.text">Front and back views from recent projects. Tap any sketch to zoom in.</p>
+        </div>
+      </div>
+      <div class="book" id="book">
+        <div class="marquee marquee--book"><div class="marquee__track" id="bookRow1"></div></div>
+        <div class="marquee marquee--book marquee--reverse"><div class="marquee__track" id="bookRow2"></div></div>
+      </div>
+    </section>
+
+    <!-- ───────── Process ───────── -->
+    <section class="process section section--yellow" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="pro.eyebrow">How it works</span></p>
+          <h2 class="h2" data-i18n-html="pro.title">Four steps from <span class="mark mark--white">hello</span> to handover.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">1</span><h3 data-i18n="pro.s1.t">We listen</h3><p data-i18n="pro.s1.d">Your brand, your space, your team's day. We start with questions, not fabric.</p></li>
+          <li class="step reveal"><span class="step__n">2</span><h3 data-i18n="pro.s2.t">We sketch</h3><p data-i18n="pro.s2.d">Front, back and every detail on paper — you see the whole look first.</p></li>
+          <li class="step reveal"><span class="step__n">3</span><h3 data-i18n="pro.s3.t">We refine</h3><p data-i18n="pro.s3.d">Colours, fabrics, logo placement and fit are tuned together with you.</p></li>
+          <li class="step reveal"><span class="step__n">4</span><h3 data-i18n="pro.s4.t">We deliver</h3><p data-i18n="pro.s4.d">Your team walks out wearing something that is unmistakably you.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── About ───────── -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__card about__card--a"><img src="assets/img/st-415.webp" alt="Sketch: cream wrap tunic with embroidered trim" loading="lazy" width="300" height="1100"></div>
+          <div class="about__card about__card--b"><img src="assets/img/st-412.webp" alt="Sketch: navy bib apron with gingham bandana" loading="lazy" width="300" height="1100"></div>
+          <svg class="about__spark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0l11 33 34-9-25 26 25 26-34-9-11 33-11-33-34 9 25-26L5 24l34 9z" fill="currentColor"/></svg>
+        </div>
+        <div class="about__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="about.eyebrow">The designer</span></p>
+          <h2 class="h2"><span data-i18n="about.hi">Hi, I'm</span> <span class="about__sig" role="img" aria-label="Hana"></span></h2>
+          <p class="lead" data-i18n="about.p1">I'm a fashion designer and visual stylist. My work spans film, theatre and advertising — places where clothes have one job: to tell you who someone is.</p>
+          <p data-i18n="about.p2">I bring that same thinking to uniforms. A uniform is the first thing your customers read about you, so I design it like a character: with a story, a palette and details that belong only to your brand.</p>
+          <a class="btn btn--ink" href="https://hanamamdouh.myportfolio.com/movie-coustum" target="_blank" rel="noopener">
+            <span data-i18n="about.cta">See my full portfolio</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Contact ───────── -->
+    <section class="contact section section--orange" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__copy reveal">
+          <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot"></span><span data-i18n="con.eyebrow">Say hello</span></p>
+          <h2 class="h2 h2--xl" data-i18n-html="con.title">Let's dress your team in its <span class="mark mark--yellow">identity</span>.</h2>
+          <p class="lead" data-i18n="con.lead">Tell Hana a little about your place. She replies on WhatsApp, usually with a few good questions.</p>
+
+          <ul class="contact__list">
+            <li>
+              <a href="https://wa.me/966568616522" target="_blank" rel="noopener" data-wa>
+                <span class="contact__ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></span>
+                <span><small data-i18n="con.wa">WhatsApp</small><b dir="ltr">+966 56 861 6522</b></span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+966568616522">
+                <span class="contact__ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>
+                <span><small data-i18n="con.phone">Call</small><b dir="ltr">+966 56 861 6522</b></span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:Hanamamdouyh100@gmail.com">
+                <span class="contact__ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span>
+                <span><small data-i18n="con.email">Email</small><b dir="ltr">Hanamamdouyh100@gmail.com</b></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://hanamamdouh.myportfolio.com/movie-coustum" target="_blank" rel="noopener">
+                <span class="contact__ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="15.500" cy="8.500" r="1.500"/></svg></span>
+                <span><small data-i18n="con.portfolio">Portfolio</small><b dir="ltr">hanamamdouh.myportfolio.com</b></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="briefForm" novalidate>
+          <span class="form__pin" aria-hidden="true"></span>
+          <h3 class="h3" data-i18n="form.title">Quick brief</h3>
+          <p class="form__sub" data-i18n="form.sub">Fill this in and it opens WhatsApp with your message ready to send.</p>
+
+          <label class="field">
+            <span data-i18n="form.name">Your name</span>
+            <input type="text" name="name" autocomplete="name" required data-i18n-attr="placeholder:form.name.ph" placeholder="e.g. Sara">
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.business">Business name</span>
+            <input type="text" name="business" autocomplete="organization" data-i18n-attr="placeholder:form.business.ph" placeholder="e.g. Sunny Café">
+          </label>
+
+          <fieldset class="field field--pills">
+            <legend data-i18n="form.type">What kind of place?</legend>
+            <div class="pills" id="pills">
+              <label><input type="radio" name="sector" value="restaurants"><span data-i18n="sec.restaurants">Restaurants</span></label>
+              <label><input type="radio" name="sector" value="cafes"><span data-i18n="sec.cafes">Cafés</span></label>
+              <label><input type="radio" name="sector" value="salons"><span data-i18n="sec.salons">Beauty salons</span></label>
+              <label><input type="radio" name="sector" value="spas"><span data-i18n="sec.spas">Spas</span></label>
+              <label><input type="radio" name="sector" value="schools"><span data-i18n="sec.schools">Schools</span></label>
+              <label><input type="radio" name="sector" value="nurseries"><span data-i18n="sec.nurseries">Nurseries</span></label>
+              <label><input type="radio" name="sector" value="events"><span data-i18n="sec.eventsLong">Events &amp; parties</span></label>
+              <label><input type="radio" name="sector" value="other"><span data-i18n="sec.other">Other</span></label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span data-i18n="form.msg">Tell us a bit more</span>
+            <textarea name="message" rows="3" data-i18n-attr="placeholder:form.msg.ph" placeholder="Team size, colours you love, when you need it…"></textarea>
+          </label>
+
+          <button class="btn btn--ink btn--block" type="submit">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span data-i18n="form.send">Send on WhatsApp</span>
+          </button>
+          <p class="form__alt"><span data-i18n="form.or">Prefer email?</span> <a href="mailto:Hanamamdouyh100@gmail.com" id="formMail" data-i18n="form.mail">Send it by email instead</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────── Footer ───────── -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="footer__sig" role="img" aria-label="Hana"></span>
+        <p class="footer__name">Uniform Edit by Hana</p>
+        <p class="footer__slogan" data-i18n="slogan">We don't just sell a uniform — we create an identity</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#fitting-room" data-i18n="nav.fit">Fitting room</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#about" data-i18n="nav.about">About Hana</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="https://wa.me/966568616522" target="_blank" rel="noopener" data-wa dir="ltr">+966 56 861 6522</a>
+        <a href="mailto:Hanamamdouyh100@gmail.com" dir="ltr">Hanamamdouyh100@gmail.com</a>
+        <a href="https://hanamamdouh.myportfolio.com/movie-coustum" target="_blank" rel="noopener" dir="ltr">hanamamdouh.myportfolio.com</a>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <span>© <span id="year">2026</span> Uniform Edit by Hana. <span data-i18n="foot.rights">All designs and sketches are the property of the designer.</span></span>
+      <a href="#top" class="footer__top" data-i18n="foot.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- floating WhatsApp -->
+  <a class="fab" href="https://wa.me/966568616522" target="_blank" rel="noopener" data-wa aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+    <span class="fab__txt" data-i18n="fab">Chat with Hana</span>
+  </a>
+
+  <!-- lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Next">›</button>
+  </dialog>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/avatar.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
