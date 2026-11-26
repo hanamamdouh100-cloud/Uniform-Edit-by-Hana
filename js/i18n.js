@@ -255,5 +255,5 @@ window.I18N = {
 /* Contact details — change once here */
 window.SITE = {
   whatsapp: "966568616522",
-  email: "Hanamamdouyh100@gmail.com"
+  email: "Hanamamdouh100@gmail.com"
 };

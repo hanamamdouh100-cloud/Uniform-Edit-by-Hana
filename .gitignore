@@ -3,3 +3,6 @@
 
 # local tooling
 .claude/
+
+# upload package
+*.zip
